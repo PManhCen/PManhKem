@@ -644,22 +644,5 @@ $$("[data-close]").forEach(b=>{
 $$(["#shareModal","#keyModal"].join(",")).forEach(m=>m.addEventListener("click",e=>{if(e.target===m)closeModal(m.id)}));
 updateCounter();
 </script>
-
-<script>
-function openFreeFireApps(){
-  // Mở Free Fire thường
-  try{
-    window.location.href = "intent://#Intent;package=com.dts.freefireth;scheme=freefire;end";
-  }catch(e){}
-
-  // Sau một khoảng ngắn thử mở Free Fire MAX.
-  setTimeout(()=>{
-    try{
-      window.location.href = "intent://#Intent;package=com.dts.freefiremax;scheme=freefiremax;end";
-    }catch(e){}
-  }, 900);
-}
-</script>
-
 </body>
 </html>
